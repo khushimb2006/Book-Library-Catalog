@@ -1,18 +1,27 @@
 # Book-Library-Catalog
-git clone https://github.com/USERNAME/book-library-catalog.git
-cd book-library-catalog
-git add .
-git commit -m "Create library catalog structure"
+📚 Book Library Catalog
 
-git add .
-git commit -m "Add book management features"
+A simple web application to manage a library's book collection.
 
-git add .
-git commit -m "Improve catalog design and search"
-git checkout -b feature/book-search
-git add .
-git commit -m "Add book search feature"
-git push -u origin feature/book-search
-git add README.md
-git commit -m "Resolve README merge conflict"
-git push
+Features
+
+- Add books
+- View books
+- Search by title or author
+- Categorize by genre
+- Check availability
+- Delete books
+
+Technologies
+
+- HTML
+- CSS
+- JavaScript
+
+Team
+
+Nexus Five 🔷
+
+Purpose
+
+To make book management simple and organized.
